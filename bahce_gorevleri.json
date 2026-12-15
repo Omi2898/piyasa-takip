@@ -6,7 +6,7 @@
   "week_end": "2026-12-21",
   "moon_summary": "Hilal → İlk Dördün → Şişkin (Büyüyen Ay)",
   "weather_summary": "Dalaman 6–18°C, Çarşamba rüzgarlı (41 km/s), Pazar-Pzt sisli",
-  "week_note": "Tüm hafta Büyüyen Ay var: bitkinin suyu (özsuyu) dallara ve yapraklara yukarı çıkar. Marul, roka, maydanoz, papatya ekmek ve sıvı organik besin vermek için harikadır; ama canlı ağaç dallarını kesmeyin (kış budamasını gelecek hafta Küçülen Ay'a bırakın). Çarşamba 41.4 km/s sert rüzgar, Cuma sabahı 6.3°C serinlik ve Pazar-Pazartesi sis var.",
+  "week_note": "Tüm hafta Büyüyen Ay var: bitkinin suyu (özsuyu) dallara ve yapraklara yukarı çıkar. Marul, roka, maydanoz, papatya ekmek ve sıvı organik besin vermek için harikadır; ama canlı ağaç dallarını kesmeyin (kış budamasını gelecek hafta Küçülen Ay'a bırakın). Çarşamba 41.4 km/s sert rüzgar, Cuma sabahı 6.3°C serinlik ve Pazar-Pazartesi sis var; sprey tarifleri 15 lt sprey pompanıza göre verilmiştir.",
   "day_meta": {
     "2026-12-15": {
       "label": "Salı, 15 Aralık",
@@ -18,7 +18,7 @@
       "label": "Çarşamba, 16 Aralık",
       "weather": "Parçalı Bulutlu • 7.6° / 15.5°C • Yağış 0.0 mm • Rüzgar 41.4 km/s • ET0 2.62 mm",
       "moon": "İlk Dördün (Büyüyen %45.2)",
-      "alert": "Kuvvetli Rüzgar (41 km/s) — Sprey ve fide dikimi yapma"
+      "alert": "Kuvvetli Rüzgar (41 km/s) — 15 lt pompa ile sprey ve fide dikimi yapma"
     },
     "2026-12-17": {
       "label": "Perşembe, 17 Aralık",
@@ -73,8 +73,8 @@
     {
       "id": "w-20261215-4",
       "category": "Organik",
-      "text": "Yaprak biti/kabuklu bit varsa akşamüstü Arap sabunu + neem/zeytinyağı karışımı uygula.",
-      "detail": "1 litre ılık suya 1 yemek kaşığı sıvı Arap sabunu (katıysa 1 tatlı kaşığı rendeleyip eritin) + 1 tatlı kaşığı soğuk sıkım neem yağı veya sızma zeytinyağı koyup beyaz köpük olana kadar çalkalayın. Rüzgarsız akşamüstü güneş batarken yaprakların özellikle ALT yüzeyine sıkın. Çiçek açan yenidünya (muşmula) dallarına kesinlikle değdirmeyin ki arılar zarar görmesin."
+      "text": "Böcek varsa 15 lt sprey pompasıyla akşamüstü Arap sabunu + neem/zeytinyağı uygula.",
+      "detail": "Tam 15 lt pompa için: kavanozda 1 çay bardağı ılık suya 225 ml (1 su bardağı + 2 yemek kaşığı) sıvı Arap sabunu + 75 ml (yarım çay bardağı / 5 yemek kaşığı) soğuk sıkım neem veya sızma zeytinyağı koyup beyaz süt gibi olana kadar çalkalayın. Pompaya 7-8 lt su koyup karışımı süzgecinden geçirin, 15 lt'ye tamamlayın. Az alan için 5 lt suya 75 ml (5 YK) Arap sabunu + 25 ml (5 TK) yağ yeter. Rüzgarsız akşamüstü yaprakların ALT yüzeyine sıkın; çiçekli yenidünyaya değdirmeyin."
     },
     {
       "id": "w-20261215-5",
@@ -114,8 +114,8 @@
       {
         "id": "d-20261216-1",
         "category": "Uyarı",
-        "text": "Kuvvetli rüzgar (41.4 km/s): bugün sprey sıkma ve fide dikme; rüzgar sonrası kırık kontrolü yap.",
-        "detail": "Rüzgarlı havada sıkılan doğal karışımlar yaprağa tutunmadan havaya uçar, yeni dikilen fideler de rüzgarda kök tutamadan kurur. Öğleden sonra rüzgar dinince avokado, guava, yenidünya ve sakız ağacının dallarını ve kazıklarını gezip kontrol edin."
+        "text": "Kuvvetli rüzgar (41.4 km/s): bugün 15 lt pompayla sprey sıkma, fide dikme; rüzgar sonrası kırık kontrolü yap.",
+        "detail": "Rüzgarlı havada 15 lt pompayla sıkılan doğal karışımlar yaprağa tutunmadan havaya uçar, yeni dikilen fideler de rüzgarda kök tutamadan kurur. Öğleden sonra rüzgar dinince avokado, guava, yenidünya ve sakız ağacının dallarını ve kazıklarını gezip kontrol edin."
       },
       {
         "id": "d-20261216-2",
@@ -140,8 +140,8 @@
       {
         "id": "d-20261217-3",
         "category": "Organik",
-        "text": "Akşamüstü turunçgil ve gülde bit varsa yaprak altına Arap sabunu + neem/zeytinyağı sık.",
-        "detail": "1 lt ılık suya 1 YK sıvı Arap sabunu + 1 TK neem yağı (veya zeytinyağı) koyup iyice çalkalayın. Güneş batarken yaprakların altına sıkın. Çiçekteki yenidünyaya kesinlikle sıkmayın."
+        "text": "Akşamüstü 15 lt pompa ile turunçgil ve gülde bit olan yaprakların altına Arap sabunu + neem/zeytinyağı sık.",
+        "detail": "15 lt pompaya 7-8 lt su koyun. Kavanozda 1 çay bardağı ılık suda 225 ml sıvı Arap sabunu + 75 ml neem/zeytinyağını bembeyaz olana kadar çalkalayıp süzgeçten geçirerek pompaya ekleyin, 15 lt'ye tamamlayın (az bitki için 5 lt suya 75 ml Arap sabunu + 25 ml yağ yeter). Güneş batarken yaprakların ALTINA sıkın, çiçekteki yenidünyaya değdirmeyin. Sonra pompayı temiz suyla durulayın."
       }
     ],
     "2026-12-18": [
@@ -160,16 +160,16 @@
       {
         "id": "d-20261218-3",
         "category": "Koruma",
-        "text": "İsteğe bağlı: şeftali, kayısı, erik, nektarin, ayva ve armut gövdelerine kaolin + kireç badana yap.",
-        "detail": "1 ölçü kaolin kili (veya sönmüş kireç) ile suyu koyu ayran/boza kıvamına getirip 1 YK sıvı Arap sabunu ekleyin. Geniş fırçayla yerden ilk dalların ayrıldığı yere kadar boyayın; kış güneşi kabuğu çatlatmasın ve kabuk böcekleri uzak dursun."
+        "text": "İsteğe bağlı: şeftali, kayısı, erik, nektarin, ayva ve armut gövdelerine fırçayla kaolin + kireç badana yap.",
+        "detail": "Kovada 1 ölçü kaolin kili (veya sönmüş kireç) ile suyu koyu ayran/boza kıvamına getirip 1 YK sıvı Arap sabunu ekleyin (pompaya koymayın, tıkar!). Geniş fırçayla yerden ilk dalların ayrıldığı yere kadar boyayın; kış güneşi kabuğu çatlatmasın."
       }
     ],
     "2026-12-19": [
       {
         "id": "d-20261219-1",
         "category": "Çiçek",
-        "text": "Sis öncesi gül ve karanfil dibini temizle; akşamüstü karbonatlı veya sarımsaklı sprey sık.",
-        "detail": "Yerdeki siyah lekeli eski yaprakları süpürün. Koruma kalkanı için 1 lt suya yarım çay kaşığı karbonat + 4-5 damla sıvı Arap sabunu + 1 çay kaşığı zeytinyağı (veya 3-4 diş ezilip 1 gece suda bekletilmiş, tülbentten süzülmüş sarımsak suyu) hazırlayıp akşamüstü ince pus gibi sıkın."
+        "text": "Sis öncesi gül ve karanfil dibini temizle; akşamüstü 15 lt pompayla karbonatlı veya sarımsaklı sprey sık.",
+        "detail": "Yerdeki siyah lekeli eski yaprakları süpürün. Tam 15 lt pompa için 2,5 YK (7,5 ÇK) yemeklik karbonatı 1 lt ılık suda tamamen eritin; kavanozda 5 YK (75 ml) zeytinyağı + 1 YK (15 ml) Arap sabununu çalkalayıp beyazlatın, ikisini süzgeçten geçirerek pompaya koyup 15 lt'ye tamamlayın (5 lt için: 1 tepeleme TK karbonat + 1 TK Arap sabunu + 1,5 YK zeytinyağı). Sarımsaklı yapacaksanız 4-5 baş sarımsağı ezip 1 gece bekletin ve çift kat tülbentten süzün. İş bitince pompayı yıkayın."
       },
       {
         "id": "d-20261219-2",
@@ -180,8 +180,8 @@
       {
         "id": "d-20261219-3",
         "category": "Hasat",
-        "text": "Olgun turunçgilleri makasla topla; hazırlanan solucan gübresi çayını genç fidan ve marullara dök.",
-        "detail": "1 avuç solucan gübresini bez torba/eski çorapla 5 lt dinlenmiş suya 24 saat daldırıp elde ettiğiniz açık çay rengindeki suyu marul, roka, nergis ve genç turunçgillerin kök çevresine dökün."
+        "text": "Olgun turunçgilleri makasla topla; solucan gübresi çayını süzgeçli kovayla genç fidan ve marullara dök.",
+        "detail": "1 avuç solucan gübresini bez torbaya/eski çoraba koyup 5 lt dinlenmiş suya (veya 3 avucu 15 lt kovaya) 24 saat daldırın; açık çay rengine dönünce süzgeçli sulama kovasıyla marul, roka, nergis ve genç turunçgillerin köküne dökün (sprey pompasına koymayın)."
       }
     ],
     "2026-12-20": [
@@ -208,8 +208,8 @@
       {
         "id": "d-20261221-2",
         "category": "Hazırlık",
-        "text": "Gelecek hafta Küçülen Ay kış budamaları için makas ve testereleri alkol veya sirkeyle temizle.",
-        "detail": "Önümüzdeki hafta özsuyu köklere çekilince kış budamasına ve yeni kök sebze ekimine başlayacağız. Budama aletlerinin pasını silip ağzını %70 kolonya veya elma sirkesiyle dezenfekte edin ki ağaçtan ağaca hastalık taşınmasın."
+        "text": "Gelecek hafta Küçülen Ay kış budamaları için makas ve testereleri temizle; 15 lt pompa süzgecini kontrol et.",
+        "detail": "Önümüzdeki hafta özsuyu köklere çekilince kış budamasına ve yeni kök sebze ekimine başlayacağız. Budama aletlerinin pasını silip ağzını %70 kolonya veya elma sirkesiyle dezenfekte edin; 15 lt pompanın süzgecinde ve memesinde tıkanıklık varsa temiz suyla açın."
       }
     ]
   },
@@ -251,36 +251,37 @@
     },
     {
       "id": "r-bocek",
-      "category": "Doğal İlaç",
-      "title": "Arap Sabunu + Neem / Zeytinyağı Böcek Spreyi",
+      "category": "15 Lt Pompa",
+      "title": "15 Lt Pompada Arap Sabunu + Neem / Zeytinyağı Spreyi",
       "steps": [
-        "1 litrelik fısfısa elinizi yakmayacak ılık su doldurun.",
-        "1 yemek kaşığı sıvı Arap sabunu ekleyin (katı kalıpsa 1 tatlı kaşığı rendeleyip az sıcak suda eritin).",
-        "1 tatlı kaşığı soğuk sıkım neem yağı (yoksa 1 tatlı kaşığı sızma zeytinyağı) ekleyip köpürene kadar çalkalayın.",
-        "Rüzgarsız akşamüstü güneş batarken yaprakların özellikle ALT yüzeyine sıkın."
+        "Tam 15 lt için küçük bir kavanozda 1 çay bardağı ılık suya 225 ml (1 su bardağı + 2 yemek kaşığı) sıvı Arap sabunu ve 75 ml (yarım çay bardağı / 5 YK) soğuk sıkım neem yağı veya sızma zeytinyağı koyup bembeyaz süt gibi olana kadar çalkalayın.",
+        "15 lt sprey pompanıza önce 7–8 lt ılık/dinlenmiş su doldurun; kavanozdaki beyaz karışımı üst süzgeçten geçirerek ekleyin, hafif çalkalayıp 15 lt çizgisine kadar suyla tamamlayın.",
+        "Az ağaç için pompanın 1/3'ünü (5 lt su) kullanıp içine 75 ml (5 YK) Arap sabunu + 25 ml (5 TK) yağ katabilirsiniz.",
+        "Basınç verip ucu ince sisleme ayarına getirin; rüzgarsız akşamüstü güneş batarken yaprakların özellikle ALT yüzeyine sıkın."
       ],
-      "warning": "Güneş tepedeyken sıkmayın (yağ yaprağı yakar) ve çiçek açmış yenidünya dallarına kesinlikle değdirmeyin (arılara zarar verir)."
+      "warning": "Güneş tepedeyken sıkmayın (yağ yaprağı yakar), çiçekli yenidünyaya değdirmeyin ve iş bitince pompayı 2-3 lt temiz suyla durulayıp memeyi temizleyin."
     },
     {
       "id": "r-mantar",
-      "category": "Mantar Koruma",
-      "title": "Karbonat, Sarımsak ve Isırgan Spreyleri",
+      "category": "15 Lt Pompa",
+      "title": "15 Lt Pompada Karbonat, Sarımsak ve Isırgan Spreyleri",
       "steps": [
-        "Karbonatlı Sprey: 1 lt suya yarım çay kaşığı yemeklik karbonat + 4-5 damla sıvı Arap sabunu + 1 çay kaşığı zeytinyağı katıp çalkalayın; akşamüstü ince pus gibi sıkın.",
-        "Sarımsaklı Sprey: 3-4 diş sarımsağı ezip 1 lt suda 1 gece (veya 6 saat) bekletin, ince tülbentten süzün (ucunu tıkamasın), 1 çay kaşığı Arap sabunu katıp sıkın.",
-        "Isırgan Özütü: Eldivenle 100 gr taze (20 gr kuru) ısırganı 1 lt suda 24 saat bekletip süzün; 10 günlük fermente gübreyse 1 ölçü özütü 10 ölçü suyla seyreltip yalnızca kök dibine dökün."
-      ]
+        "Karbonatlı Sprey (15 lt): 2,5 yemek kaşığı (7,5 çay kaşığı) yemeklik karbonatı 1 lt ılık suda tamamen eritin. Kavanozda 5 yemek kaşığı (75 ml) zeytinyağı + 1 yemek kaşığı (15 ml) Arap sabununu çalkalayıp beyazlatın; ikisini süzgeçten geçirip 15 lt pompada suya tamamlayın (5 lt için: 1 tepeleme TK karbonat + 1 TK sabun + 1,5 YK zeytinyağı).",
+        "Sarımsaklı Sprey (15 lt): 4–5 baş (45–50 diş) sarımsağı ezip 2–3 lt suda 1 gece bekletin, pompa memesini tıkamaması için çift kat tülbentten 2 kez süzün; 5 YK (75 ml) Arap sabunu ile pompada 15 lt'ye tamamlayın.",
+        "Isırgan Özütü: 1,5 kg taze (300 gr kuru) ısırganı kovada 15 lt suda 24 saat bekletip ince tülbentten süzerek pompaya alın. 10 günlük fermente ısırgan gübresini pompaya koymayın; kovada 1 ölçü özüt + 10 ölçü su (1,5 lt özüt + 13,5 lt su) ile sadece köke dökün."
+      ],
+      "warning": "Karbonat tortusu veya sarımsak zarı pompa ucunu tıkar; mutlaka iyice eritip tülbentten süzün ve kullanım sonrası pompayı temiz suyla yıkayın."
     },
     {
       "id": "r-badana",
       "category": "Kış Koruma",
       "title": "Gövde Badana (Kaolin + Kireç) ve Bakır Notu",
       "steps": [
-        "1 ölçü kaolin kili veya sönmüş kireci kovada suyla koyu ayran / boza kıvamına gelene kadar karıştırın.",
+        "1 ölçü kaolin kili veya sönmüş kireci kovada suyla koyu ayran / boza kıvamına gelene kadar karıştırın (pompaya konulmaz, fırçayla sürülür).",
         "Yağmurda hemen akmaması için içine 1 yemek kaşığı sıvı Arap sabunu katın.",
         "Geniş boya fırçasıyla gövdeyi topraktan ilk ana dallara kadar beyaza boyayın (güneş yanığı ve kabuk çatlamasını önler)."
       ],
-      "warning": "Organik bakır/bordo bulamacı bu hafta kullanılmaz; yalnızca tüm yapraklar dökülünce tam uyku döneminde, geçmişte ciddi mantar görülen ağaçlarda Küçülen Ay + kuru havada zorunluysa uygulanır."
+      "warning": "Organik bakır/bordo bulamacı bu hafta kullanılmaz; yalnızca tüm yapraklar dökülünce tam uyku döneminde, geçmişte ciddi mantar görülen ağaçlarda Küçülen Ay + kuru havada zorunluysa 15 lt pompaya süzülerek uygulanır."
     },
     {
       "id": "r-besleme",
@@ -288,7 +289,7 @@
       "title": "Kompost, Solucan Gübresi Çayı ve Odun Külü",
       "steps": [
         "Kompost / Yanmış Gübre: Kötü kokmayan, toprak kokulu gübreyi gövdeden 1 karış uzağa (dış dal hizasına) 2-3 cm serip tırmıkla karıştırın.",
-        "Solucan Gübresi Çayı: 1 avuç solucan gübresini bez torbaya/eski çoraba koyup 5 lt dinlenmiş klorsuz suda 24 saat bekletin; açık çay rengine dönünce köklere dökün.",
+        "Solucan Gübresi Çayı: 1 avuç solucan gübresini bez torbaya koyup 5 lt (veya 3 avucu 15 lt kovada) dinlenmiş klorsuz suda 24 saat bekletin; açık çay rengine dönünce süzgeçli sulama kovasıyla köklere dökün (pompaya koymayın).",
         "Odun Külü: Yalnızca doğal odun külünü asma, incir, nar ve sebze yatak kenarlarına ince pudra gibi serpin."
       ],
       "warning": "Taze yanmamış gübre kökü yakar. Kömür/boyalı tahta külü kullanmayın. Turunçgillerin dibine fazla kül dökmeyin (hafif asitli toprak severler)."
@@ -308,7 +309,7 @@
     {
       "id": "b-turuncgil",
       "title": "Turunçgiller (Mandalina, Portakal, Limon, Kumkuat)",
-      "summary": "Perşembe sabahı parmak testi 5-7 cm kuru çıkarsa dış çembere derin su verin. Olgun meyveleri dalı yırtmadan saplı makasla toplayın. Gençlere solucan gübresi çayı dökebilirsiniz; yaprak altında bit varsa Perşembe akşamüstü Arap sabunu + neem/zeytinyağı sıkın."
+      "summary": "Perşembe sabahı parmak testi 5-7 cm kuru çıkarsa dış çembere derin su verin. Olgun meyveleri dalı yırtmadan saplı makasla toplayın. Gençlere solucan gübresi çayı dökebilirsiniz; yaprak altında bit varsa Perşembe akşamüstü 15 lt pompada (azsa 5 lt ölçüyle) Arap sabunu + neem/zeytinyağı sıkın."
     },
     {
       "id": "b-subtropik",
@@ -318,7 +319,7 @@
     {
       "id": "b-cekirdekli",
       "title": "Meyve Ağaçları & Bağ (Erik, Şeftali, Kayısı, Nektarin, Vişne, Ayva, Armut, Zeytin, İncir, Nar, Dut, Asma)",
-      "summary": "Büyüyen Ay nedeniyle sert kış budamasını gelecek hafta Küçülen Ay'a erteleyin; sadece kırık/kuru dalları ve şeftali, erik, kayısı, vişne, nektarindeki kuru mumya meyveleri temizleyin. Zeytin, incir, nar, dut ve asma dış çemberine yanmış kompost serin; asma eski kabuklarını soyun, asma/incir/nara az odun külü ekleyin. İsteğe bağlı Cuma günü gövdelere kaolin+kireç badana sürün."
+      "summary": "Büyüyen Ay nedeniyle sert kış budamasını gelecek hafta Küçülen Ay'a erteleyin; sadece kırık/kuru dalları ve şeftali, erik, kayısı, vişne, nektarindeki kuru mumya meyveleri temizleyin. Zeytin, incir, nar, dut ve asma dış çemberine yanmış kompost serin; asma eski kabuklarını soyun, asma/incir/nara az odun külü ekleyin. İsteğe bağlı Cuma günü gövdelere fırçayla kaolin+kireç badana sürün."
     },
     {
       "id": "b-sebze",
@@ -328,8 +329,8 @@
     {
       "id": "b-cicek",
       "title": "Çiçekler (Gül, Nergis, Papatya, Karanfil)",
-      "summary": "Nergis otlarını temizleyip solucan gübresi çayı verin, yalnızca sabah sulayın. Gül ve karanfil dibindeki siyah lekeli eski yaprakları süpürüp Cumartesi akşamüstü karbonatlı veya sarımsaklı sprey sıkın (gül budamasını Küçülen Ay'a bırakın). Bahçe kenarlarına Büyüyen Ay'da yeni papatya tohumu serpin."
+      "summary": "Nergis otlarını temizleyip solucan gübresi çayı verin, yalnızca sabah sulayın. Gül ve karanfil dibindeki siyah lekeli eski yaprakları süpürüp Cumartesi akşamüstü 15 lt pompada (az alan için 5 lt ölçüyle) karbonatlı veya sarımsaklı sprey sıkın (gül budamasını Küçülen Ay'a bırakın). Bahçe kenarlarına Büyüyen Ay'da yeni papatya tohumu serpin."
     }
   ],
-  "generated_at": "2026-12-15T16:35:50+03:00"
+  "generated_at": "2026-12-15T16:53:30+03:00"
 }
