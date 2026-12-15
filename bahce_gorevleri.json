@@ -1,41 +1,92 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "region": "Dalaman",
   "week_label": "15–21 Aralık 2026",
   "week_start": "2026-12-15",
   "week_end": "2026-12-21",
   "moon_summary": "Hilal → İlk Dördün → Şişkin (Büyüyen Ay)",
-  "weather_summary": "Dalaman 6–18°C, Çarşamba rüzgarlı, Pazar-Pzt sisli",
+  "weather_summary": "Dalaman 6–18°C, Çarşamba rüzgarlı (41 km/s), Pazar-Pzt sisli",
+  "week_note": "Tüm hafta Büyüyen Ay var: bitkinin suyu (özsuyu) dallara ve yapraklara yukarı çıkar. Marul, roka, maydanoz, papatya ekmek ve sıvı organik besin vermek için harikadır; ama canlı ağaç dallarını kesmeyin (kış budamasını gelecek hafta Küçülen Ay'a bırakın). Çarşamba 41.4 km/s sert rüzgar, Cuma sabahı 6.3°C serinlik ve Pazar-Pazartesi sis var.",
+  "day_meta": {
+    "2026-12-15": {
+      "label": "Salı, 15 Aralık",
+      "weather": "Kapalı • 7.7° / 13.6°C • Yağış 0.0 mm • Rüzgar 11.5 km/s • ET0 0.82 mm",
+      "moon": "Hilal (Büyüyen %34.8)",
+      "alert": ""
+    },
+    "2026-12-16": {
+      "label": "Çarşamba, 16 Aralık",
+      "weather": "Parçalı Bulutlu • 7.6° / 15.5°C • Yağış 0.0 mm • Rüzgar 41.4 km/s • ET0 2.62 mm",
+      "moon": "İlk Dördün (Büyüyen %45.2)",
+      "alert": "Kuvvetli Rüzgar (41 km/s) — Sprey ve fide dikimi yapma"
+    },
+    "2026-12-17": {
+      "label": "Perşembe, 17 Aralık",
+      "weather": "Parçalı Bulutlu • 7.5° / 17.5°C • Yağış 0.0 mm • Rüzgar 31.0 km/s • ET0 2.43 mm",
+      "moon": "İlk Dördün (Büyüyen %55.8)",
+      "alert": ""
+    },
+    "2026-12-18": {
+      "label": "Cuma, 18 Aralık",
+      "weather": "Az Bulutlu • 6.3° / 17.3°C • Yağış 0.0 mm • Rüzgar 14.4 km/s • ET0 1.62 mm",
+      "moon": "Şişkin Ay (Büyüyen %66.2)",
+      "alert": "Haftanın En Serin Sabahı (6.3°C) — Avokado/Guava malçını tamamla"
+    },
+    "2026-12-19": {
+      "label": "Cumartesi, 19 Aralık",
+      "weather": "Kapalı • 8.1° / 16.9°C • Yağış 0.0 mm • Rüzgar 14.8 km/s • ET0 1.08 mm",
+      "moon": "Şişkin Ay (Büyüyen %75.8)",
+      "alert": ""
+    },
+    "2026-12-20": {
+      "label": "Pazar, 20 Aralık",
+      "weather": "Sisli • 10.5° / 17.2°C • Yağış 0.3 mm (%43) • Rüzgar 11.5 km/s • ET0 0.87 mm",
+      "moon": "Şişkin Ay (Büyüyen %84.3)",
+      "alert": "Sisli / %43 nem — Sulama ve sprey yapma"
+    },
+    "2026-12-21": {
+      "label": "Pazartesi, 21 Aralık",
+      "weather": "Sisli • 9.3° / 16.6°C • Yağış 0.0 mm (%38) • Rüzgar 14.0 km/s • ET0 0.69 mm",
+      "moon": "Şişkin Ay (Büyüyen %91.2)",
+      "alert": "Sisli — Sis açılınca mantar kontrolü yap"
+    }
+  },
   "haftalik": [
     {
       "id": "w-20261215-1",
       "category": "Ay Takvimi",
-      "text": "Büyüyen Ay haftası: marul, roka, maydanoz ve papatya ek; canlı ağaç dallarını kesme (kış budamasını gelecek hafta Küçülen Ay'a bırak)."
+      "text": "Büyüyen Ay haftası: marul, roka, maydanoz ve papatya ek; canlı ağaç dallarını kesme.",
+      "detail": "Ay büyürken özsuyu yukarı, yapraklara çıkar. Bu yüzden yapraklı sebze ekmek ve sıvı besin vermek için çok uygundur. Ancak erik, şeftali, kayısı, nektarin, vişne, ayva, armut, asma, incir, nar, dut, trabzon hurması ve hünnapta sert kış budamasını gelecek hafta Küçülen Ay'a bırakın; bu hafta sadece kırık veya tamamen kurumuş dalları kesin."
     },
     {
       "id": "w-20261215-2",
       "category": "Malç/Soğuk",
-      "text": "Avokado ve guava diplerine gövdeden 1 karış boşluk bırakarak 8-10 cm kuru yaprak/saman malçı ser (Cuma sabahı 6°C)."
+      "text": "Avokado ve guava diplerine gövdeden 1 karış boşlukla 8-10 cm kuru yaprak/saman malçı ser.",
+      "detail": "Cuma sabahı 6.3°C ile haftanın en serin sabahı olacak; vadi tabanında yer seviyesi daha soğuk hissedilebilir. Gövdeye değdirmeden (1 karış / 10 cm boşluk bırakarak) simit gibi çember yapıp bir el yüksekliğinde (8-10 cm) hastalıksız kuru yaprak veya saman yayın. Gövdeye yaslanırsa kabuk çürür ve fare saklanır."
     },
     {
       "id": "w-20261215-3",
       "category": "Sulama",
-      "text": "Parmak testi 5-7 cm kuru çıkarsa Perşembe sabahı marul, roka, maydanoz ve turunçgil dış çemberini sula (sakız ağacını sulama)."
+      "text": "Parmak testi 5-7 cm kuru çıkarsa Perşembe sabahı marul, roka, maydanoz ve turunçgilleri sula.",
+      "detail": "İşaret parmağınızı 2 boğum (5-7 cm) toprağa sokun: nemliyse su vermeyin, kuru ve tozluysa sulayın. Turunçgillerde (mandalina, portakal, limon, kumkuat) suyu gövde dibine değil, dalların gölgesinin bittiği dış çembere (taç izdüşümüne) sabah 09:00-11:00 arası dökün. Sakız ağacını kışın hiç sulamayın; Pazar-Pazartesi sisli havada da sulama yapmayın."
     },
     {
       "id": "w-20261215-4",
       "category": "Organik",
-      "text": "Bit varsa akşamüstü 1 lt suya 1 YK Arap sabunu + 1 TK neem/zeytinyağı sık; çiçekteki yenidünyaya kesinlikle değdirme."
+      "text": "Yaprak biti/kabuklu bit varsa akşamüstü Arap sabunu + neem/zeytinyağı karışımı uygula.",
+      "detail": "1 litre ılık suya 1 yemek kaşığı sıvı Arap sabunu (katıysa 1 tatlı kaşığı rendeleyip eritin) + 1 tatlı kaşığı soğuk sıkım neem yağı veya sızma zeytinyağı koyup beyaz köpük olana kadar çalkalayın. Rüzgarsız akşamüstü güneş batarken yaprakların özellikle ALT yüzeyine sıkın. Çiçek açan yenidünya (muşmula) dallarına kesinlikle değdirmeyin ki arılar zarar görmesin."
     },
     {
       "id": "w-20261215-5",
       "category": "Kompost",
-      "text": "Zeytin, incir, nar, dut, asma ve hurma dış çemberine yanmış kompost ser; şeftali/erikteki kuru mumya meyveleri temizle."
+      "text": "Ağaç dış çemberlerine yanmış kompost ser; şeftali/erikteki kuru mumya meyveleri temizle.",
+      "detail": "Zeytin, incir, nar, dut, asma, trabzon hurması, hünnap ve iğde dallarının bittiği dış halkanın altına (gövdeden 1 karış uzağa) toprak kokulu yanmış çiftlik gübresi veya kompostu 2-3 cm serpip tırmıkla karıştırın. Asma, incir ve nara 1-2 avuç temiz odun külü ekleyebilirsiniz (turunçgile dökmeyin). Ağaç üstünde kalan büzüşmüş çürük mumya meyveleri toplayıp bahçeden uzaklaştırın."
     },
     {
       "id": "w-20261215-6",
       "category": "Hasat",
-      "text": "Toprakta kalan tatlı patatesleri hafta bitmeden sök; olgun mandalina, portakal, limon ve kumkuatları saplı makasla topla."
+      "text": "Toprakta kalan tatlı patatesleri sök; olgun turunçgilleri saplı makasla topla.",
+      "detail": "Tatlı patates yumruları ıslak kış toprağında çürüyebilir; hafta sonu sis gelmeden çatal belle kenardan kaldırıp yıkamadan toprağını silkeleyin ve 12-15°C kuru, havadar yerde karton kutuda saklayın. Mandalina, portakal, limon ve kumkuatları elinizle çekip dalı yırtmadan saplı makasla kesin."
     }
   ],
   "gunluk": {
@@ -43,106 +94,242 @@
       {
         "id": "d-20261215-1",
         "category": "Rüzgar",
-        "text": "Yarınki rüzgar öncesi avokado, guava, sakız ağacı ve genç turunçgil kazık bağlarını 8 şeklinde gevşekçe kontrol et."
+        "text": "Yarınki sert rüzgar öncesi avokado, guava, sakız ağacı ve genç turunçgil kazık bağlarını kontrol et.",
+        "detail": "Genç fidanın yanındaki kazığa pamuklu bez şerit veya jüt ipi '8' harfi çizer gibi çapraz bağlayın. Gövde ile ip arasında 2 parmak boşluk bırakın ki fidan rüzgarda esnesin ve tel/ip kabuğu kesmesin."
       },
       {
         "id": "d-20261215-2",
         "category": "Temizlik",
-        "text": "Şeftali, erik, kayısı, vişne ve nektarindeki kuru mumya meyveleri ve lekeli yaprakları toplayıp uzaklaştır."
+        "text": "Şeftali, erik, kayısı, vişne ve nektarindeki kuru mumya meyveleri ve lekeli yaprakları topla.",
+        "detail": "Dallarda asılı kalmış kurumuş çürük meyveler baharda çiçek çürüten mantarların yuvasıdır. Hepsini toplayıp yerdeki siyah lekeli yapraklarla birlikte bahçe dışına çıkarın (komposta atmayın). Makas kullandıysanız ağzını kolonya veya elma sirkesiyle silin."
       },
       {
         "id": "d-20261215-3",
         "category": "Sebze",
-        "text": "Marul, roka ve maydanoz yataklarını elle otlardan arındır; parmak testi kuruysa hafifçe sula."
+        "text": "Marul, roka ve maydanoz yataklarını elle otlardan temizle; gerekiyorsa hafif sula.",
+        "detail": "Küçük yabani otları kökleriyle birlikte nazikçe çekin ki sebzelerin suyunu ve besinini çalmasınlar. Parmak testi 5 cm derinde kuru çıkıyorsa süzgeçli kovayla toprağı hafifçe ıslatın."
       }
     ],
     "2026-12-16": [
       {
         "id": "d-20261216-1",
         "category": "Uyarı",
-        "text": "Kuvvetli rüzgar (41 km/s): bugün fısfıs sprey sıkma ve fide dikme; öğleden sonra fidan desteklerini ve dalları kontrol et."
+        "text": "Kuvvetli rüzgar (41.4 km/s): bugün sprey sıkma ve fide dikme; rüzgar sonrası kırık kontrolü yap.",
+        "detail": "Rüzgarlı havada sıkılan doğal karışımlar yaprağa tutunmadan havaya uçar, yeni dikilen fideler de rüzgarda kök tutamadan kurur. Öğleden sonra rüzgar dinince avokado, guava, yenidünya ve sakız ağacının dallarını ve kazıklarını gezip kontrol edin."
       },
       {
         "id": "d-20261216-2",
         "category": "Gözlem",
-        "text": "Yüksek buharlaşma nedeniyle akşama doğru marul, roka, gül ve nergislerin toprak nemini parmakla kontrol et."
+        "text": "Yüksek buharlaşma (ET0 2.62 mm) nedeniyle akşamüstü sebze ve çiçek toprağının nemini kontrol et.",
+        "detail": "Marul, roka, maydanoz, gül ve nergis yataklarında parmağınızı 2 boğum toprağa batırıp kuruma derecesine bakın; asıl derin sulamayı rüzgarın yatışacağı yarın sabaha bırakın."
       }
     ],
     "2026-12-17": [
       {
         "id": "d-20261217-1",
         "category": "Sulama",
-        "text": "Sabah serinliğinde marul, roka, maydanoz ve parmak testi kuru çıkan turunçgillerin dış çemberini derinlemesine sula."
+        "text": "Sabah serinliğinde marul, roka, maydanoz ve kuru çıkan turunçgil dış çemberini derinlemesine sula.",
+        "detail": "Dünkü rüzgar toprağı kuruttu. 09:00-11:00 arası sebze yataklarını ve parmak testinde 5-7 cm kuru çıkan mandalina, portakal, limon, kumkuatların gövdeden uzak taç izdüşümünü yavaşça sulayın. Sakız ağacına kesinlikle su vermeyin."
       },
       {
         "id": "d-20261217-2",
         "category": "Ekim",
-        "text": "İlk Dördün (Büyüyen Ay): boş yataklara taze marul, roka, maydanoz ve bahçe kenarlarına papatya tohumu ek."
+        "text": "İlk Dördün (Büyüyen Ay): boş yataklara yeni marul, roka, maydanoz ve papatya tohumu ek.",
+        "detail": "Büyüyen Ay'da ekilen yapraklılar ve çiçekler hızlı filizlenir. Tohumları çok derine gömmeyin; üzerini ince elenmiş toprakla örtüp süzgeçli kovayla nazikçe ıslatın. Bahçe kenarlarına serpeceğiniz papatya, ileride uğur böceklerini ve arıları çeker."
       },
       {
         "id": "d-20261217-3",
         "category": "Organik",
-        "text": "Akşamüstü turunçgil ve gülde bit varsa yaprak altına Arap sabunu + neem/zeytinyağı sık (yenidünya çiçeklerine sıkma)."
+        "text": "Akşamüstü turunçgil ve gülde bit varsa yaprak altına Arap sabunu + neem/zeytinyağı sık.",
+        "detail": "1 lt ılık suya 1 YK sıvı Arap sabunu + 1 TK neem yağı (veya zeytinyağı) koyup iyice çalkalayın. Güneş batarken yaprakların altına sıkın. Çiçekteki yenidünyaya kesinlikle sıkmayın."
       }
     ],
     "2026-12-18": [
       {
         "id": "d-20261218-1",
         "category": "Soğuk",
-        "text": "En serin sabah (6°C): avokado ve guava kök çanaklarına gövdeden 1 karış uzak kalacak şekilde 8-10 cm kuru yaprak malçı ser."
+        "text": "En serin sabah (6.3°C): avokado ve guava kök çanaklarına 8-10 cm kuru yaprak malçı ser.",
+        "detail": "Genç avokado ve guava gövdesine 1 karış (10 cm) hiç değdirmeden dışa doğru simit şeklinde 8-10 cm kalınlığında kuru yaprak veya saman örtün. Bu katman kökleri vadi ayazından battaniye gibi korur."
       },
       {
         "id": "d-20261218-2",
         "category": "Sebze",
-        "text": "Toprakta kalan tatlı patatesleri çatal belle sök; havuç ve pancarları seyreltip açılan kök omuzlarını toprakla ört."
+        "text": "Kalan tatlı patatesleri sök; havuç ve pancarları seyreltip açılan kök omuzlarını toprakla ört.",
+        "detail": "Tatlı patatesi çatal belle kenardan kaldırıp yıkamadan kurutarak 12-15°C kuru yere alın. Havuç ve pancarda sıkışık çıkan zayıf fideleri kök sarsmadan çekip salatada kullanın; toprak üstüne çıkan turuncu/mor kök omuzlarını avucunuzla toprakla kapatın ki yeşillenip acılaşmasın."
       },
       {
         "id": "d-20261218-3",
         "category": "Koruma",
-        "text": "İsteğe bağlı: şeftali, kayısı, erik, nektarin, ayva ve armut gövdelerine ayran kıvamında kaolin kili + kireç badana sür."
+        "text": "İsteğe bağlı: şeftali, kayısı, erik, nektarin, ayva ve armut gövdelerine kaolin + kireç badana yap.",
+        "detail": "1 ölçü kaolin kili (veya sönmüş kireç) ile suyu koyu ayran/boza kıvamına getirip 1 YK sıvı Arap sabunu ekleyin. Geniş fırçayla yerden ilk dalların ayrıldığı yere kadar boyayın; kış güneşi kabuğu çatlatmasın ve kabuk böcekleri uzak dursun."
       }
     ],
     "2026-12-19": [
       {
         "id": "d-20261219-1",
         "category": "Çiçek",
-        "text": "Sis öncesi gül ve karanfil dibindeki eski yaprakları temizle; akşamüstü karbonatlı su veya süzülmüş sarımsak spreyi sık."
+        "text": "Sis öncesi gül ve karanfil dibini temizle; akşamüstü karbonatlı veya sarımsaklı sprey sık.",
+        "detail": "Yerdeki siyah lekeli eski yaprakları süpürün. Koruma kalkanı için 1 lt suya yarım çay kaşığı karbonat + 4-5 damla sıvı Arap sabunu + 1 çay kaşığı zeytinyağı (veya 3-4 diş ezilip 1 gece suda bekletilmiş, tülbentten süzülmüş sarımsak suyu) hazırlayıp akşamüstü ince pus gibi sıkın."
       },
       {
         "id": "d-20261219-2",
         "category": "Besleme",
-        "text": "Zeytin, incir, nar, dut, asma, hurma, hünnap ve iğde dış çemberine yanmış kompost ser; asma eski kabuklarını soy."
+        "text": "Zeytin, incir, nar, dut, asma, hurma, hünnap ve iğde dış çemberine yanmış kompost ser.",
+        "detail": "Ağaç gövdesinden 1 karış uzak başlayarak dalların gölgesi hizasına 2-3 cm toprak kokulu yanmış gübre/kompost serip hafif tırmıklayın. Asma gövdesindeki gevşek kuru kabukları elinizle soyun; asma, incir ve nar dibine 1-2 avuç temiz odun külü serpin."
       },
       {
         "id": "d-20261219-3",
         "category": "Hasat",
-        "text": "Olgun mandalina, portakal, limon ve kumkuatları makasla topla; hazırlanan solucan gübresi çayını genç fidan ve marullara dök."
+        "text": "Olgun turunçgilleri makasla topla; hazırlanan solucan gübresi çayını genç fidan ve marullara dök.",
+        "detail": "1 avuç solucan gübresini bez torba/eski çorapla 5 lt dinlenmiş suya 24 saat daldırıp elde ettiğiniz açık çay rengindeki suyu marul, roka, nergis ve genç turunçgillerin kök çevresine dökün."
       }
     ],
     "2026-12-20": [
       {
         "id": "d-20261220-1",
         "category": "Uyarı",
-        "text": "Sisli ve nemli hava: mantar riskine karşı bugün kesinlikle sulama yapma ve yapraklara sprey sıkma."
+        "text": "Sisli ve nemli hava (%43 yağış olasılığı): bugün kesinlikle sulama yapma ve sprey sıkma.",
+        "detail": "Hava zaten sisli ve nemli olduğu için ıslanan yapraklar gece kurumaz; bu da külleme ve kara leke gibi mantar hastalıklarını hızla çoğaltır. Bugün tüm bitkileri kendi haline bırakın."
       },
       {
         "id": "d-20261220-2",
         "category": "Çiçek/Ot",
-        "text": "Salyangoz için marul, roka ve nergis çevresine ezilmiş yumurta kabuğu şeridi çek; kompost yığınını alt-üst edip havalandır."
+        "text": "Salyangoz için marul, roka ve nergis çevresine ezilmiş yumurta kabuğu çek; kompostu havalandır.",
+        "detail": "Yıkanıp kurutulmuş yumurta kabuklarını ufak ufak ezip sebze ve nergis öbeklerinin etrafına 2-3 cm eninde şerit yapın (keskin kenar salyangozu durdurur). Kompost yığınını yaba/kürekle alt-üst edip oksijen aldırın."
       }
     ],
     "2026-12-21": [
       {
         "id": "d-20261221-1",
         "category": "Gözlem",
-        "text": "Öğlen sis açılınca gül, karanfil, marul ve turunçgilde mantar lekesi kontrolü yap; taze sebzeleri hasat et."
+        "text": "Öğlen sis açılınca gül, karanfil, marul ve turunçgilde mantar kontrolü yap; taze sebze hasat et.",
+        "detail": "Yapraklarda beyaz unsu tabaka veya siyah/kahverengi leke görürseniz o yaprakları temiz makasla kesip bahçeden uzaklaştırın. Mutfak için taze marul, roka, maydanoz, havuç ve pancar toplayın."
       },
       {
         "id": "d-20261221-2",
         "category": "Hazırlık",
-        "text": "Gelecek hafta Küçülen Ay kış budamaları için makas ve testereleri temizleyip alkol veya elma sirkesiyle dezenfekte et."
+        "text": "Gelecek hafta Küçülen Ay kış budamaları için makas ve testereleri alkol veya sirkeyle temizle.",
+        "detail": "Önümüzdeki hafta özsuyu köklere çekilince kış budamasına ve yeni kök sebze ekimine başlayacağız. Budama aletlerinin pasını silip ağzını %70 kolonya veya elma sirkesiyle dezenfekte edin ki ağaçtan ağaca hastalık taşınmasın."
       }
     ]
   },
-  "generated_at": "2026-12-15T16:28:38+03:00"
+  "rehber": [
+    {
+      "id": "r-sulama",
+      "category": "Sulama",
+      "title": "Parmak Testi ve Doğru Sulama Nasıl Yapılır?",
+      "steps": [
+        "Ağacın veya sebze yatağının kenarında toprağı elinizle hafifçe açıp işaret parmağınızı 2 boğum (5–7 cm) derine sokun.",
+        "Parmağınız serin ve nemli çıkıyorsa su vermeyin; kuru ve tozlu çıkıyorsa sulama zamanı gelmiştir.",
+        "Suyu asla gövde dibine dökmeyin; dalların bittiği dış çemberin altına (taç izdüşümüne) yavaşça verin (ince saçak kökler oradadır).",
+        "Kışın yalnızca sabah 09:00–11:00 arası sulayın ki gece donu/serinliğinde kökler buz gibi ıslak kalmasın."
+      ],
+      "warning": "Pazar–Pazartesi gibi sisli günlerde ve sakız ağacı dibinde kesinlikle sulama yapmayın."
+    },
+    {
+      "id": "r-malc",
+      "category": "Toprak",
+      "title": "Malçlama (Kış Battaniyesi) Nasıl Serilir?",
+      "steps": [
+        "Üzerinde siyah leke veya küf olmayan kuru ağaç yaprakları, saman ya da kuru ot toplayın.",
+        "Ağacın gövdesinin etrafında 1 karış (10 cm) açık boşluk bırakın — malçı gövdeye yaslamayın.",
+        "Bu boşluğun dışından kök çanağına bir el yüksekliğinde (8–10 cm) simit şeklinde yayın.",
+        "Malç toprağı sıcak tutar, rüzgarda nemin uçmasını önler ve yabani otları bastırır."
+      ],
+      "warning": "Gövdeye dayanan ıslak malç kabuğu çürütür ve kemirgenlere yuva yapar."
+    },
+    {
+      "id": "r-herek",
+      "category": "Destek",
+      "title": "Rüzgar Desteği ('8' Şeklinde Kazık Bağlama)",
+      "steps": [
+        "Genç fidanın rüzgar yönüne sağlam bir tahta kazık çakın.",
+        "Pamuklu bez şerit veya jüt ip kullanın (tel veya ince naylon ip kullanmayın).",
+        "İpi kazık ile gövde arasında '8' harfi çizer gibi çapraz geçirip bağlayın.",
+        "Gövde ile ip arasında 2 parmak boşluk bırakın ki fidan esneyebilsin ve büyüdükçe boğulmasın."
+      ]
+    },
+    {
+      "id": "r-bocek",
+      "category": "Doğal İlaç",
+      "title": "Arap Sabunu + Neem / Zeytinyağı Böcek Spreyi",
+      "steps": [
+        "1 litrelik fısfısa elinizi yakmayacak ılık su doldurun.",
+        "1 yemek kaşığı sıvı Arap sabunu ekleyin (katı kalıpsa 1 tatlı kaşığı rendeleyip az sıcak suda eritin).",
+        "1 tatlı kaşığı soğuk sıkım neem yağı (yoksa 1 tatlı kaşığı sızma zeytinyağı) ekleyip köpürene kadar çalkalayın.",
+        "Rüzgarsız akşamüstü güneş batarken yaprakların özellikle ALT yüzeyine sıkın."
+      ],
+      "warning": "Güneş tepedeyken sıkmayın (yağ yaprağı yakar) ve çiçek açmış yenidünya dallarına kesinlikle değdirmeyin (arılara zarar verir)."
+    },
+    {
+      "id": "r-mantar",
+      "category": "Mantar Koruma",
+      "title": "Karbonat, Sarımsak ve Isırgan Spreyleri",
+      "steps": [
+        "Karbonatlı Sprey: 1 lt suya yarım çay kaşığı yemeklik karbonat + 4-5 damla sıvı Arap sabunu + 1 çay kaşığı zeytinyağı katıp çalkalayın; akşamüstü ince pus gibi sıkın.",
+        "Sarımsaklı Sprey: 3-4 diş sarımsağı ezip 1 lt suda 1 gece (veya 6 saat) bekletin, ince tülbentten süzün (ucunu tıkamasın), 1 çay kaşığı Arap sabunu katıp sıkın.",
+        "Isırgan Özütü: Eldivenle 100 gr taze (20 gr kuru) ısırganı 1 lt suda 24 saat bekletip süzün; 10 günlük fermente gübreyse 1 ölçü özütü 10 ölçü suyla seyreltip yalnızca kök dibine dökün."
+      ]
+    },
+    {
+      "id": "r-badana",
+      "category": "Kış Koruma",
+      "title": "Gövde Badana (Kaolin + Kireç) ve Bakır Notu",
+      "steps": [
+        "1 ölçü kaolin kili veya sönmüş kireci kovada suyla koyu ayran / boza kıvamına gelene kadar karıştırın.",
+        "Yağmurda hemen akmaması için içine 1 yemek kaşığı sıvı Arap sabunu katın.",
+        "Geniş boya fırçasıyla gövdeyi topraktan ilk ana dallara kadar beyaza boyayın (güneş yanığı ve kabuk çatlamasını önler)."
+      ],
+      "warning": "Organik bakır/bordo bulamacı bu hafta kullanılmaz; yalnızca tüm yapraklar dökülünce tam uyku döneminde, geçmişte ciddi mantar görülen ağaçlarda Küçülen Ay + kuru havada zorunluysa uygulanır."
+    },
+    {
+      "id": "r-besleme",
+      "category": "Besleme",
+      "title": "Kompost, Solucan Gübresi Çayı ve Odun Külü",
+      "steps": [
+        "Kompost / Yanmış Gübre: Kötü kokmayan, toprak kokulu gübreyi gövdeden 1 karış uzağa (dış dal hizasına) 2-3 cm serip tırmıkla karıştırın.",
+        "Solucan Gübresi Çayı: 1 avuç solucan gübresini bez torbaya/eski çoraba koyup 5 lt dinlenmiş klorsuz suda 24 saat bekletin; açık çay rengine dönünce köklere dökün.",
+        "Odun Külü: Yalnızca doğal odun külünü asma, incir, nar ve sebze yatak kenarlarına ince pudra gibi serpin."
+      ],
+      "warning": "Taze yanmamış gübre kökü yakar. Kömür/boyalı tahta külü kullanmayın. Turunçgillerin dibine fazla kül dökmeyin (hafif asitli toprak severler)."
+    },
+    {
+      "id": "r-salyangoz",
+      "category": "Bariyer",
+      "title": "Yumurta Kabuğu Bariyeri ve Makas Temizliği",
+      "steps": [
+        "Yumurta kabuklarını yıkayıp kurutun, elinizle ufak ufak ezip marul, roka ve nergis yataklarının çevresine 2-3 cm eninde halka çekin.",
+        "Yumuşak gövdeli salyangoz ve sümüklüböcekler bu keskin kırıkların üzerinden geçemez.",
+        "Kuru veya hastalıklı dal kestikten sonra başka ağaca geçerken makas ağzını %70 kolonya ya da elma sirkesiyle silin."
+      ]
+    }
+  ],
+  "bitkiler": [
+    {
+      "id": "b-turuncgil",
+      "title": "Turunçgiller (Mandalina, Portakal, Limon, Kumkuat)",
+      "summary": "Perşembe sabahı parmak testi 5-7 cm kuru çıkarsa dış çembere derin su verin. Olgun meyveleri dalı yırtmadan saplı makasla toplayın. Gençlere solucan gübresi çayı dökebilirsiniz; yaprak altında bit varsa Perşembe akşamüstü Arap sabunu + neem/zeytinyağı sıkın."
+    },
+    {
+      "id": "b-subtropik",
+      "title": "Tropik & Özel (Avokado, Guava, Yenidünya, Trabzon Hurması, Sakız Ağacı, Hünnap, İğde)",
+      "summary": "Avokado ve guava için Salı kazık bağlarını kontrol edip Cuma sabahı (6.3°C) öncesi 8-10 cm malç serin. Yenidünya çiçekte olduğundan kesinlikle sprey sıkmayın, sadece dip otu temizleyip kompost ekleyin. Sakız ağacını kışın sulamayın. Trabzon hurması, hünnap ve iğdenin sağlıklı dökülen yapraklarını malç bırakın, lekelileri uzaklaştırın."
+    },
+    {
+      "id": "b-cekirdekli",
+      "title": "Meyve Ağaçları & Bağ (Erik, Şeftali, Kayısı, Nektarin, Vişne, Ayva, Armut, Zeytin, İncir, Nar, Dut, Asma)",
+      "summary": "Büyüyen Ay nedeniyle sert kış budamasını gelecek hafta Küçülen Ay'a erteleyin; sadece kırık/kuru dalları ve şeftali, erik, kayısı, vişne, nektarindeki kuru mumya meyveleri temizleyin. Zeytin, incir, nar, dut ve asma dış çemberine yanmış kompost serin; asma eski kabuklarını soyun, asma/incir/nara az odun külü ekleyin. İsteğe bağlı Cuma günü gövdelere kaolin+kireç badana sürün."
+    },
+    {
+      "id": "b-sebze",
+      "title": "Sebzeler (Marul, Roka, Maydanoz, Tatlı Patates, Pancar, Havuç)",
+      "summary": "Büyüyen Ay'da yeni marul, roka ve maydanoz ekin; Perşembe sabahı sulayın, etrafına ezilmiş yumurta kabuğu çekin. Toprakta kalan tatlı patatesleri hafta bitmeden çatal belle söküp yıkamadan 12-15°C kuru yerde saklayın. Havuç ve pancarları seyreltip açılan kök omuzlarını toprakla örtün (yeni kök tohumunu Küçülen Ay'a bırakın)."
+    },
+    {
+      "id": "b-cicek",
+      "title": "Çiçekler (Gül, Nergis, Papatya, Karanfil)",
+      "summary": "Nergis otlarını temizleyip solucan gübresi çayı verin, yalnızca sabah sulayın. Gül ve karanfil dibindeki siyah lekeli eski yaprakları süpürüp Cumartesi akşamüstü karbonatlı veya sarımsaklı sprey sıkın (gül budamasını Küçülen Ay'a bırakın). Bahçe kenarlarına Büyüyen Ay'da yeni papatya tohumu serpin."
+    }
+  ],
+  "generated_at": "2026-12-15T16:35:50+03:00"
 }
