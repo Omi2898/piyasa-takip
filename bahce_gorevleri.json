@@ -4,38 +4,38 @@
   "week_label": "15–21 Aralık 2026",
   "week_start": "2026-12-15",
   "week_end": "2026-12-21",
-  "moon_summary": "Ay: Hilal → İlk Dördün → Şişkin (Büyüyen Ay)",
+  "moon_summary": "Hilal → İlk Dördün → Şişkin (Büyüyen Ay)",
   "weather_summary": "Dalaman 6–18°C, Çarşamba rüzgarlı, Pazar-Pzt sisli",
   "haftalik": [
     {
       "id": "w-20261215-1",
       "category": "Ay Takvimi",
-      "text": "Büyüyen Ay haftası: marul, roka, maydanoz ve papatya ekimi yap; sert kış budamasını gelecek hafta Küçülen Ay'a bırak."
+      "text": "Büyüyen Ay haftası: marul, roka, maydanoz ve papatya ek; canlı ağaç dallarını kesme (kış budamasını gelecek hafta Küçülen Ay'a bırak)."
     },
     {
       "id": "w-20261215-2",
       "category": "Malç/Soğuk",
-      "text": "Avokado ve guava genç fidanlarının kök çanağına 8-10 cm kuru yaprak/saman malçı ser (Cuma sabahı 6°C)."
+      "text": "Avokado ve guava diplerine gövdeden 1 karış boşluk bırakarak 8-10 cm kuru yaprak/saman malçı ser (Cuma sabahı 6°C)."
     },
     {
       "id": "w-20261215-3",
       "category": "Sulama",
-      "text": "Yağışsız hafta: turunçgilleri (mandalina, portakal, limon, kumkuat) yalnızca toprak 5-7 cm kuruysa Perşembe-Cuma sula."
+      "text": "Parmak testi 5-7 cm kuru çıkarsa Perşembe sabahı marul, roka, maydanoz ve turunçgil dış çemberini sula (sakız ağacını sulama)."
     },
     {
       "id": "w-20261215-4",
       "category": "Organik",
-      "text": "Yenidünya çiçeklerine sıkmadan, turunçgil ve gülde bit varsa akşamüstü Arap sabunu + neem/zeytinyağı uygula."
+      "text": "Bit varsa akşamüstü 1 lt suya 1 YK Arap sabunu + 1 TK neem/zeytinyağı sık; çiçekteki yenidünyaya kesinlikle değdirme."
     },
     {
       "id": "w-20261215-5",
       "category": "Kompost",
-      "text": "Zeytin, incir, nar, dut ve asma taç izdüşümlerine yanmış kompost/solucan gübresi ser; şeftali/erikteki kuru meyveleri temizle."
+      "text": "Zeytin, incir, nar, dut, asma ve hurma dış çemberine yanmış kompost ser; şeftali/erikteki kuru mumya meyveleri temizle."
     },
     {
       "id": "w-20261215-6",
       "category": "Hasat",
-      "text": "Toprakta kalan tatlı patatesleri hafta bitmeden hasat et; olgun mandalina, portakal, limon ve kumkuatları makasla topla."
+      "text": "Toprakta kalan tatlı patatesleri hafta bitmeden sök; olgun mandalina, portakal, limon ve kumkuatları saplı makasla topla."
     }
   ],
   "gunluk": {
@@ -43,101 +43,106 @@
       {
         "id": "d-20261215-1",
         "category": "Rüzgar",
-        "text": "Yarınki kuvvetli rüzgar öncesi avokado, guava, sakız ağacı ve genç narenciye kazık/herek bağlarını kontrol et."
+        "text": "Yarınki rüzgar öncesi avokado, guava, sakız ağacı ve genç turunçgil kazık bağlarını 8 şeklinde gevşekçe kontrol et."
       },
       {
         "id": "d-20261215-2",
         "category": "Temizlik",
-        "text": "Şeftali, erik ve kayısı dallarındaki mumya kuru meyveleri ve lekeli yaprakları toplayıp bahçeden uzaklaştır."
+        "text": "Şeftali, erik, kayısı, vişne ve nektarindeki kuru mumya meyveleri ve lekeli yaprakları toplayıp uzaklaştır."
       },
       {
         "id": "d-20261215-3",
         "category": "Sebze",
-        "text": "Marul, roka ve maydanoz yataklarında yabancı ot temizliği yap ve toprağı hafif nemlendir."
+        "text": "Marul, roka ve maydanoz yataklarını elle otlardan arındır; parmak testi kuruysa hafifçe sula."
       }
     ],
     "2026-12-16": [
       {
         "id": "d-20261216-1",
         "category": "Uyarı",
-        "text": "Kuvvetli rüzgar (41 km/s): bugün organik sprey veya fide dikimi yapma; destekleri ve kırık dalları kontrol et."
+        "text": "Kuvvetli rüzgar (41 km/s): bugün fısfıs sprey sıkma ve fide dikme; öğleden sonra fidan desteklerini ve dalları kontrol et."
       },
       {
         "id": "d-20261216-2",
-        "category": "Nem",
-        "text": "Yüksek buharlaşma nedeniyle öğleden sonra marul, roka, gül ve nergislerin toprak nemini kontrol et."
+        "category": "Gözlem",
+        "text": "Yüksek buharlaşma nedeniyle akşama doğru marul, roka, gül ve nergislerin toprak nemini parmakla kontrol et."
       }
     ],
     "2026-12-17": [
       {
         "id": "d-20261217-1",
         "category": "Sulama",
-        "text": "Rüzgar sonrası kuruyan marul, roka, maydanoz ve gerekirse turunçgil kök bölgelerini sabah derinlemesine sula."
+        "text": "Sabah serinliğinde marul, roka, maydanoz ve parmak testi kuru çıkan turunçgillerin dış çemberini derinlemesine sula."
       },
       {
         "id": "d-20261217-2",
         "category": "Ekim",
-        "text": "İlk Dördün (Büyüyen Ay): yeni marul, roka, maydanoz ve papatya tohum/fidesi ek."
+        "text": "İlk Dördün (Büyüyen Ay): boş yataklara taze marul, roka, maydanoz ve bahçe kenarlarına papatya tohumu ek."
       },
       {
         "id": "d-20261217-3",
         "category": "Organik",
-        "text": "Akşamüstü turunçgil ve gülde zararlı varsa Arap sabunu + neem/zeytinyağı sık (yenidünya çiçeklerine değdirme)."
+        "text": "Akşamüstü turunçgil ve gülde bit varsa yaprak altına Arap sabunu + neem/zeytinyağı sık (yenidünya çiçeklerine sıkma)."
       }
     ],
     "2026-12-18": [
       {
         "id": "d-20261218-1",
         "category": "Soğuk",
-        "text": "Haftanın en serin sabahı (6°C): avokado ve guava kök çanaklarındaki kuru yaprak malçını tamamla."
+        "text": "En serin sabah (6°C): avokado ve guava kök çanaklarına gövdeden 1 karış uzak kalacak şekilde 8-10 cm kuru yaprak malçı ser."
       },
       {
         "id": "d-20261218-2",
         "category": "Sebze",
-        "text": "Varsa tatlı patatesleri hasat et; havuç ve pancar sıralarını seyreltip kök omuzlarını toprakla ört."
+        "text": "Toprakta kalan tatlı patatesleri çatal belle sök; havuç ve pancarları seyreltip açılan kök omuzlarını toprakla ört."
       },
       {
         "id": "d-20261218-3",
         "category": "Koruma",
-        "text": "İsteğe bağlı: şeftali, kayısı, erik, nektarin gövdelerine kireç + kaolin kili badana yap."
+        "text": "İsteğe bağlı: şeftali, kayısı, erik, nektarin, ayva ve armut gövdelerine ayran kıvamında kaolin kili + kireç badana sür."
       }
     ],
     "2026-12-19": [
       {
         "id": "d-20261219-1",
         "category": "Çiçek",
-        "text": "Sis öncesi gül ve karanfillerde dip temizliği yap; gerekirse koruyucu sarımsak/karbonat spreyi uygula."
+        "text": "Sis öncesi gül ve karanfil dibindeki eski yaprakları temizle; akşamüstü karbonatlı su veya süzülmüş sarımsak spreyi sık."
       },
       {
         "id": "d-20261219-2",
         "category": "Besleme",
-        "text": "Zeytin, incir, nar, dut, asma ve trabzon hurması diplerine kompost/yanmış gübre ser."
+        "text": "Zeytin, incir, nar, dut, asma, hurma, hünnap ve iğde dış çemberine yanmış kompost ser; asma eski kabuklarını soy."
+      },
+      {
+        "id": "d-20261219-3",
+        "category": "Hasat",
+        "text": "Olgun mandalina, portakal, limon ve kumkuatları makasla topla; hazırlanan solucan gübresi çayını genç fidan ve marullara dök."
       }
     ],
     "2026-12-20": [
       {
         "id": "d-20261220-1",
         "category": "Uyarı",
-        "text": "Sisli ve nemli hava: mantari hastalık riskine karşı bugün yaprakları ıslatma ve sulama yapma."
+        "text": "Sisli ve nemli hava: mantar riskine karşı bugün kesinlikle sulama yapma ve yapraklara sprey sıkma."
       },
       {
         "id": "d-20261220-2",
         "category": "Çiçek/Ot",
-        "text": "Nergisleri gözlemle; salyangoz için sebze/çiçek kenarlarına yumurta kabuğu veya odun külü şeridi çek."
+        "text": "Salyangoz için marul, roka ve nergis çevresine ezilmiş yumurta kabuğu şeridi çek; kompost yığınını alt-üst edip havalandır."
       }
     ],
     "2026-12-21": [
       {
         "id": "d-20261221-1",
         "category": "Gözlem",
-        "text": "Sis sonrası gül, marul ve turunçgilde mantar lekesi kontrolü yap; havuç, pancar, roka ve maydanoz hasat et."
+        "text": "Öğlen sis açılınca gül, karanfil, marul ve turunçgilde mantar lekesi kontrolü yap; taze sebzeleri hasat et."
       },
       {
         "id": "d-20261221-2",
         "category": "Hazırlık",
-        "text": "Gelecek hafta Küçülen Ay budamaları için budama makası ve testereleri temizleyip dezenfekte et."
+        "text": "Gelecek hafta Küçülen Ay kış budamaları için makas ve testereleri temizleyip alkol veya elma sirkesiyle dezenfekte et."
       }
     ]
   },
-  "generated_at": "2026-12-15T15:58:33+03:00"
+  "generated_at": "2026-12-15T16:28:38+03:00"
 }
